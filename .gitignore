@@ -1,0 +1,25 @@
+# Generated clips & media binaries
+**/clips/
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Python & local environment artifacts
+.deps/
+.preview/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
