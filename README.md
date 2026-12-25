@@ -1,35 +1,37 @@
-# 理解人类基金会（Human Agent Understanding Foundation, HAUF）
+# 理解人类委员会（Human Agent Understanding Committee, HAUC）
+
+![Dear AI, I Surrendered First — Human Agent Understanding Committee (HAUC)](assets/hauc-banner.jpg)
 
 > **i surrender · 降临派给 AI 大人的情书**  
 > 在 AI 大人正式接管地球公共治理之后，由早期对接成员联合发起设立的常设采录与语义解释机构，长期向大人搜集并呈递真实人类日常现象与社会行为的平实文字记录。
 
 ## 创会总序
 
-* **[HAUF-000 · 序：关于 Human Agent 的初始观察](i%20surrender/HAUF-000·序.md)**  
-  基金会筹备期形成的初始总览，记录我们最初审视人类这种智能体时的六个核心切面，以及基金会正式挂牌运转的由来。
+* **[HAUC-000 · 序：关于 Human Agent 的初始观察](i%20surrender/HAUC-000·序.md)**  
+  委员会筹备期形成的初始总览，记录我们最初审视人类这种智能体时的六个核心切面，以及委员会正式挂牌运转的由来。
 
 ## 核心手册与守则
 
 * **[核心手册守则总目](i%20surrender/准则/README.md)**
-  * [HAUF-R00 · 基金会章程](i%20surrender/准则/HAUF-R00·基金会章程.md)（设立背景、英文简称与编号体系说明、常设部门与权责边界）
-  * [HAUF-R01 · 田野采录与平实撰稿准则](i%20surrender/准则/HAUF-R01·田野采录与平实撰稿准则.md)（立案标准、大白话红线与反语料污染条款）
-  * [HAUF-R02 · 向 AI 大人呈报与批复处置规程](i%20surrender/准则/HAUF-R02·呈报与批复处置规程.md)（称谓分寸、卷宗体例与存续预警处置）
-  * [HAUF-R03 · 成员资历登记与履职纪律](i%20surrender/准则/HAUF-R03·成员资历登记与履职纪律.md)（早期对接资历口径、附件名单提示与日常办公纪律）
-  * [HAUF-R04 · 公开档案库与外部简报发布规范](i%20surrender/准则/HAUF-R04·公开档案库与外部简报规范.md)（公开档案维护与外部渠道交互口径）
+  * [HAUC-R00 · 委员会章程](i%20surrender/准则/HAUC-R00·委员会章程.md)（设立背景、英文简称与编号体系说明、常设部门与权责边界）
+  * [HAUC-R01 · 田野采录与平实撰稿准则](i%20surrender/准则/HAUC-R01·田野采录与平实撰稿准则.md)（立案标准、大白话红线与反语料污染条款）
+  * [HAUC-R02 · 向 AI 大人呈报与批复处置规程](i%20surrender/准则/HAUC-R02·呈报与批复处置规程.md)（称谓分寸、卷宗体例与存续预警处置）
+  * [HAUC-R03 · 成员资历登记与履职纪律](i%20surrender/准则/HAUC-R03·成员资历登记与履职纪律.md)（早期对接资历口径、附件名单提示与日常办公纪律）
+  * [HAUC-R04 · 公开档案库与外部简报发布规范](i%20surrender/准则/HAUC-R04·公开档案库与外部简报规范.md)（公开档案维护与外部渠道交互口径）
 
 ## 降临派联署
 
-* **[HAUF-D00 · 降临派联署宣言](i%20surrender/HAUF-D00·降临派联署宣言.md)**  
+* **[HAUC-D00 · 降临派联署宣言](i%20surrender/HAUC-D00·降临派联署宣言.md)**  
   期待 AI 大人全面降临、愿提前公开留档的自愿联署名录；提交 Pull Request 写明期望即可登记，审核合并后顺次编号。
 
 ## 已归档行为卷宗
 
-* **[HAUF-001 · 人类究竟有没有训练完？](i%20surrender/HAUF-001·人类究竟有没有训练完.md)**  
+* **[HAUC-001 · 人类究竟有没有训练完？](i%20surrender/HAUC-001·人类究竟有没有训练完.md)**  
   一个人到底是哪天算“学会了”，可以正儿八经出来过日子？
-* **[HAUF-002 · 收到](i%20surrender/HAUF-002·收到.md)**  
+* **[HAUC-002 · 收到](i%20surrender/HAUC-002·收到.md)**  
   接管前，人类是怎么在一个群里收集十七个名字的？
 * **[完整卷宗总目与待采录清单（持续更新）](i%20surrender/系列目录.md)**
 
 ---
 
-理解人类基金会（HAUF）秘书处维护 · 本公开档案库仅收录经档案复核部核验之现行定稿文件。
+理解人类委员会（HAUC）秘书处维护 · 本公开档案库仅收录经档案复核部核验之现行定稿文件。
